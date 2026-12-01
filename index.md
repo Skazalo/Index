@@ -13,7 +13,7 @@ https://on.soundcloud.com/z8EWcIiSSV0iRSjQxZ
 # New Perscription
 This was my third project
 
-<img width="139" height="155" alt="download" src="https://github.com/user-attachments/assets/b5b3ee94-62bc-44ad-bc57-28b264f53f3e" />
+<img width="139" height="155" alt="download" src="1.png" />
 
 https://youtu.be/VddxVTee4SY
 
