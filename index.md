@@ -6,7 +6,7 @@ https://github.com/Skazalo/Reflections-on-Markdown
 # Grocery Store at 7pm in Autumn
 This assignment was fun when recording because I had to do this during my work shift, getting carts from the parking lot at my supermarket. I didn't have time to mess up and I didn't want anyone to steal it, so I threw my recorder on top of the tall ice machine in the front area. This let the microphone pick everything up from around the room. However, It was hard to get the 25 minute recording down to under a minute.
 
-<img width="300 alt="download" src=" " />
+<img height="300" alt="download" src="3.png" />
 
 https://on.soundcloud.com/z8EWcIiSSV0iRSjQxZ
 
