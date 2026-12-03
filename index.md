@@ -1,25 +1,19 @@
-# Reflection of Markdown
+# Reflections on Markdown
 This was the first assignment done for this class. I experimented with a lot of the basics on Markdown and showcased my abilities in a short piece of text.
 
-https://github.com/Skazalo/Reflections-on-Markdown
+[Reflections on Markdown](https://github.com/Skazalo/Reflections-on-Markdown)
 
 # Grocery Store at 7pm in Autumn
 This assignment was fun when recording because I had to do this during my work shift, getting carts from the parking lot at my supermarket. I didn't have time to mess up and I didn't want anyone to steal it, so I threw my recorder on top of the tall ice machine in the front area. This let the microphone pick everything up from around the room. However, It was hard to get the 25 minute recording down to under a minute.
 
-<img height="300" alt="download" src="3.png" />
-
-https://on.soundcloud.com/z8EWcIiSSV0iRSjQxZ
+[<img height="300" alt="download" src="3.png" />](https://on.soundcloud.com/z8EWcIiSSV0iRSjQxZ)
 
 # New Perscription
 I learned how to use adobe pro and film my shots with more focus and precision on a certain object. Video is the best way to show change over time, as we get to see the change ourselves, over the course of the video. Editing a digital video means rearranging clips on a software, adding your own sound effects, and adding visual effects. Non-linear editing is editing without adding digital effects to the video. I wish I could film more at the eyecare place. I was only able to get a couple of scenes, as I had to reschedule the time and place of getting my new glasses and it was hard to film then. Video is the most engaging form of media for a lot of reasons. As of now, its the clearest way to document our own lives. Nam Jun Paik expanded on this in the art displays where it was shown that every human would have a TV channel dedicated to them (very similar to social media).
 
-<img height="300" alt="download" src="1.png" />
-
-https://youtu.be/VddxVTee4SY
+[<img height="300" alt="download" src="1.png" />](https://youtu.be/VddxVTee4SY)
 
 # Simon Says Circuit Project
 This was my fourth project for this class, where I programmed the circuit kit to play "Simon Says". I followed a guide, and learned how to use CircuitPython to code the circuit. I then changed the colors, noises, and made cutout of scrapbook paper to make a more colorful presentation.
 
-<img width="300" alt="download" src="2.png" />
-
-https://youtube.com/shorts/0p5GRyDblAE?feature=share
+[<img width="300" alt="download" src="2.png" />](https://youtube.com/shorts/0p5GRyDblAE?feature=share)
