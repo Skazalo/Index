@@ -17,3 +17,7 @@ I learned how to use adobe pro and film my shots with more focus and precision o
 This was my fourth project for this class, where I programmed the circuit kit to play "Simon Says". I followed a guide, and learned how to use CircuitPython to code the circuit. I then changed the colors, noises, and made cutout of scrapbook paper to make a more colorful presentation.
 
 [<img width="300" alt="download" src="2.png" />](https://youtube.com/shorts/0p5GRyDblAE?feature=share)
+
+# Konfektchik
+
+<img height="300" alt="download" src="actual4.png" />
