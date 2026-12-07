@@ -1,5 +1,5 @@
 # Reflections on Markdown
-This was the first assignment done for this class. I experimented with a lot of the basics on Markdown and showcased my abilities in a short piece of text.
+This was the first assignment done for this class. I experimented with a lot of the basics on Markdown and showcased my abilities in a short piece of text. This document shall have the rest of my reflections on working on Markdown.
 
 [<img height="300" alt="download" src="1.jpg" />](https://github.com/Skazalo/Reflections-on-Markdown)
 
@@ -14,11 +14,11 @@ I learned how to use adobe pro and film my shots with more focus and precision o
 [<img height="300" alt="download" src="1.png" />](https://youtu.be/VddxVTee4SY)
 
 # Simon Says Circuit Project
-This was my fourth project for this class, where I programmed the circuit kit to play "Simon Says". I followed a guide, and learned how to use CircuitPython to code the circuit. I then changed the colors, noises, and made cutout of scrapbook paper to make a more colorful presentation.
+This was my fourth project for this class, where I programmed the circuit kit to play "Simon Says". I followed a guide, and learned how to use CircuitPython to code the circuit. I then changed the colors, noises, and made cutout of scrapbook paper to make a more colorful presentation. The Circuit Project was the most difficult project for me, because my circuit never arrived, and I had to borrow one from the teacher. I was also kind of slow to starting the decorations of the circuit, and I only used scrapbook paper to make my presentation more colorful. I made the cut-out paper look more like the actual toy that this program was based off of.
 
 [<img width="300" alt="download" src="2.png" />](https://youtube.com/shorts/0p5GRyDblAE?feature=share)
 
-# Konfektchik
-This was the little creature I made for the embroidery project. It was very fun designing him, as I enjoy character design a lot. It was a little difficult to minimize the colors, but I think the lack of too many colors make him stand out well. 
+# Konfetchik
+This was the little creature I made for the embroidery project, Konfetchik. It was very fun designing him, as I enjoy character design a lot. It was a little difficult to minimize the colors, but I think the lack of too many colors make him stand out well. This was my favorite project since it went along very well with graphic design, which is my passion. I got to make my own digital creation, and while simple, I'm very happy with how he came out. 
 
 [<img height="300" alt="download" src="actual4.png" />](https://youtu.be/vobz9mo1Ero)
