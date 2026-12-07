@@ -1,7 +1,7 @@
 # Reflections on Markdown
 This was the first assignment done for this class. I experimented with a lot of the basics on Markdown and showcased my abilities in a short piece of text. This document shall have the rest of my reflections on working on Markdown.
 
-[<img height="300" alt="download" src="1.jpg" />]target=https://github.com/Skazalo/Reflections-on-Markdown
+[<img height="300" alt="download" src="1.jpg" />](https://github.com/Skazalo/Reflections-on-Markdown){:target="_blank" rel="noopener"}
 
 # Grocery Store at 7pm in Autumn
 This assignment was fun when recording because I had to do this during my work shift, getting carts from the parking lot at my supermarket. I didn't have time to mess up and I didn't want anyone to steal it, so I threw my recorder on top of the tall ice machine in the front area. This let the microphone pick everything up from around the room. However, It was hard to get the 25 minute recording down to under a minute.
