@@ -21,4 +21,4 @@ This was my fourth project for this class, where I programmed the circuit kit to
 # Konfektchik
 This was the little creature I made for the embroidery project. It was very fun designing him, as I enjoy character design a lot. It was a little difficult to minimize the colors, but I think the lack of too many colors make him stand out well. 
 
-<img height="300" alt="download" src="actual4.png" />
+[<img height="300" alt="download" src="actual4.png" />](https://youtu.be/vobz9mo1Ero)
